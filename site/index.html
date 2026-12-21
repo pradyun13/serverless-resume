@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name · Cloud / DevOps Engineer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Your Name</h1><p>Cloud &amp; DevOps Engineer</p></header>
+  <main>
+    <section><h2>About</h2><p>Short summary here.</p></section>
+    <section><h2>Skills</h2><p>AWS · Terraform · Kubernetes · CI/CD</p></section>
+  </main>
+  <footer>Visitors: <span id="count">…</span></footer>
+  <script>
+    const API_URL = "https://YOUR_API_ID.execute-api.ap-south-1.amazonaws.com/count";
+    fetch(API_URL).then(r => r.json())
+      .then(d => document.getElementById("count").textContent = d.count)
+      .catch(() => document.getElementById("count").textContent = "n/a");
+  </script>
+</body>
+</html>

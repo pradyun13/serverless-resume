@@ -1,0 +1,4 @@
+.terraform/
+*.tfstate*
+counter.zip
+__pycache__/
