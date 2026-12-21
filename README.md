@@ -155,15 +155,6 @@ Open the `site_url` output in your browser.
 
 **Tear down:** `terraform -chdir=infra destroy`
 
-## 📸 Screenshots
-
-| Live site | Pipeline run |
-|---|---|
-| ![Site](docs/images/screenshot-site.png) | ![Actions](docs/images/screenshot-actions.png) |
-
-| Terraform apply | AWS resources |
-|---|---|
-| ![Terraform](docs/images/screenshot-terraform.png) | ![Console](docs/images/screenshot-console.png) |
 
 ## 💰 Cost
 
@@ -182,17 +173,7 @@ Open the `site_url` output in your browser.
 - **CloudFront caching hides deploys**: forgetting to invalidate makes it look like the deploy failed.
 - **OIDC removes a whole class of risk**: no leaked keys, short-lived credentials, auditable role sessions.
 
-## 🔮 Future Improvements
-
-- [ ] Custom domain with ACM certificate and Route 53
-- [ ] Remote Terraform state (S3 + DynamoDB locking)
-- [ ] CloudWatch alarms and dashboard for Lambda errors and latency
-- [ ] AWS WAF rate limiting on the API
-- [ ] Multi-environment setup (dev / prod) with Terraform workspaces
 
 ## 👤 Author
 
-**Your Name** · [LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
-
----
-<sub>If you found this useful, a ⭐ on the repo is appreciated.</sub>
+Pradyun · [LinkedIn](https://linkedin.com/in/pradyun-r) · [GitHub](https://github.com/pradyun13)
